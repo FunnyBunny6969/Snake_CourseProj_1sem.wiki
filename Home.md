@@ -16,6 +16,7 @@ _**Ностальгия:**_ Игра возвращает нас в эпоху �
 ![image](https://github.com/user-attachments/assets/c60e6c73-ec04-4189-97f1-3f7e5bbf8c7a)
 
 Если вас смущают прямоугольные символы, то у нас для вас хорошие новости! Мы добавили поддержку режима с квадратными символами.
+
 ![image](https://github.com/user-attachments/assets/b988de63-6ce6-4764-919b-a1dae3f31e09)
 
 
